@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Jogo</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-image: url('fundo.jpg'); /* Coloque sua imagem aqui */
+            background-size: cover;
+            background-position: center;
+            font-family: Arial, sans-serif;
+        }
+
+        .menu {
+            background: rgba(0, 0, 0, 0.5);
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            color: white;
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 30px;
+        }
+
+        button {
+            display: block;
+            width: 200px;
+            margin: 10px auto;
+            padding: 15px;
+            font-size: 18px;
+            background-color: #28a745;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        button:hover {
+            background-color: #218838;
+        }
+
+        .creditos-btn {
+            background-color: #007bff;
+        }
+
+        .creditos-btn:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <div class="menu">
+        <h1>Meu Jogo</h1>
+        <button onclick="iniciarJogo()">Começar</button>
+        <button class="creditos-btn" onclick="mostrarCreditos()">Créditos</button>
+    </div>
+
+    <script>
+        function iniciarJogo() {
+            alert("O jogo começou! (Aqui você pode mudar para outra página ou iniciar o game)");
+        }
+
+        function mostrarCreditos() {
+            alert("Criado por Lucas e ChatGPT 😎");
+        }
+    </script>
+</body>
+</html>
